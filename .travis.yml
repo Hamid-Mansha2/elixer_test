@@ -1,0 +1,13 @@
+dist: focal
+os: linux
+language: elixir
+
+elixir:
+  - 1.14.5
+
+otp_release:
+  - 24.0
+
+script:
+  - elixir --version
+  - erl -version
